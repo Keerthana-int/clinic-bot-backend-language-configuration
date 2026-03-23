@@ -1,0 +1,70 @@
+{
+  "English": {
+    "upload_instruction": "You can upload the lab reports, prescriptions, image/video using upload button which will help doctor during consultation.",
+    "thank_you": "Thank you and get well soon."
+  },
+  "Hindi": {
+    "upload_instruction": "आप लैब रिपोर्ट, नुस्खे, चित्र/वीडियो अपलोड बटन का उपयोग करके अपलोड कर सकते हैं जो परामर्श के दौरान डॉक्टर की मदद करेंगे।",
+    "thank_you": "धन्यवाद और आप जल्द स्वस्थ हों।"
+  },
+  "Kannada": {
+    "upload_instruction": "ಸಮಾಲೋಚನೆಯ ಸಮಯದಲ್ಲಿ ವೈದ್ಯರಿಗೆ ಸಹಾಯವಾಗುವ ಲ್ಯಾಬ್ ವರದಿಗಳು, ಪ್ರಿಸ್ಕ್ರಿಪ್ಷನ್‌ಗಳು, ಚಿತ್ರ/ವೀಡಿಯೊಗಳನ್ನು ನೀವು ಅಪ್‌ಲೋಡ್ ಬಟನ್ ಬಳಸಿ ಅಪ್‌ಲೋಡ್ ಮಾಡಬಹುದು.",
+    "thank_you": "ಧನ್ಯವಾದಗಳು ಮತ್ತು ಬೇಗ ಗುಣಮುಖರಾಗಿ."
+  },
+  "Tamil": {
+    "upload_instruction": "அப்லோட் பட்டனைப் பயன்படுத்தி ஆய்வக அறிக்கைகள், மருந்துகள், படம்/வீடியோ ஆகியவற்றை நீங்கள் பதிவேற்றலாம், இது ஆலோசனையின் போது மருத்துவருக்கு உதவும்.",
+    "thank_you": "நன்றி, நீங்கள் விரைவில் குணமடைய வாழ்த்துகள்।"
+  },
+  "Telugu": {
+    "upload_instruction": "సంప్రదింపుల సమయంలో డాక్టరుకు సహాయపడే ల్యాబ్ రిపోర్టులు, ప్రిస్క్రిప్షన్లు, ఫోటో/వీడియోలను మీరు అప్‌లోడ్ బటన్ ఉపయోగించి అప్‌లోడ్ చేయవచ్చు.",
+    "thank_you": "ధన్యవాదాలు, త్వరగా కోలుకోండి."
+  },
+  "Malayalam": {
+    "upload_instruction": "കൺസൾട്ടേഷൻ സമയത്ത് ഡോക്ടറെ സഹായിക്കുന്ന ലാബ് റിപ്പോർട്ടുകൾ, കുറിപ്പുകൾ, ചിത്രം/വീഡിയോ എന്നിവ അപ്‌ലോഡ് ബಟൺ ഉപയോഗിച്ച് നിങ്ങൾക്ക് അപ്‌ലോഡ് ചെയ്യാം.",
+    "thank_you": "നന്ദി, എത്രയും വേഗം സുഖം പ്രാപിക്കട്ടെ."
+  },
+  "Marathi": {
+    "upload_instruction": "सल्लामसलत दरम्यान डॉक्टरांना मदत करण्यासाठी तुम्ही अपलोड बटण वापरून लॅब रिपोर्ट, प्रिस्क्रिप्शन, चित्र/व्हिडिओ अपलोड करू शकता.",
+    "thank_you": "धन्यवाद आणि लवकर बरे व्हा."
+  },
+  "Bengali": {
+    "upload_instruction": "পরামর্শের সময় ডাক্তারকে সাহায্য করার জন্য আপনি আপলোড বোতাম ব্যবহার করে ল্যাব রিপোর্ট, প্রেসক্রিপশন, ছবি/ভিডিও আপলোড করতে পারেন।",
+    "thank_you": "ধন্যবাদ, দ্রুত সুস্থ হয়ে উঠুন।"
+  },
+  "Odia": {
+    "upload_instruction": "ଆପଣ ଅପଲୋଡ୍ ବଟନ୍ ବ୍ୟବହାର କରି ଲ୍ୟାବ୍ ରିପୋର୍ଟ, ପ୍ରେସକ୍ରିପସନ୍, ପ୍ରତିଛବି/ଭିଡିଓ ଅପଲୋଡ୍ କରିପାରିବେ ଯାହା ପରାମର୍ଶ ସମୟରେ ଡାକ୍ତରଙ୍କୁ ସାହାଯ୍ୟ କରିବ |",
+    "thank_you": "ଧନ୍ୟବାଦ ଏବଂ ଶୀଘ୍ର ସୁସ୍ଥ ହୁଅନ୍ତୁ |"
+  },
+  "Assamese": {
+    "upload_instruction": "আপুনি আপলোড বুটাম ব্যবহার কৰি লেব ৰিপ'ৰ্ট, প্ৰেচক্ৰিপচন, ছবি/ভিডিঅ' আপলোড কৰিব পাৰে যিয়ে পৰামৰ્ಶৰ সময়ত চিকিৎসকক সহায় কৰিব।",
+    "thank_you": "ধন্যবাদ আৰু সোনকালে সুস্থ হওক।"
+  },
+  "Gujarati": {
+    "upload_instruction": "તમે લેબ રિપોર્ટ્સ, પ્રિસ્ક્રિપ્શન્સ, ઈમેજ/વિડિયો અપલોડ બટનનો ઉપયોગ કરીને અપલોડ કરી શકો છો જે કન્સલ્ટેશન દરમિયાન ડોક્ટરને મદદ કરશે。",
+    "thank_you": "આભાર અને જલ્દી સ્વસ્થ થાઓ。"
+  },
+  "Nepali": {
+    "upload_instruction": "तपाईंले अपलोड बटन प्रयोग गरेर ल्याब रिपोर्टहरू, प्रिस्क्रिप्सनहरू, छवि/भिडियोहरू अपलोड गर्न सक्नुहुन्छ जसले परामर्शको क्रममा डाक्टरलाई मद्दत गर्नेछ।",
+    "thank_you": "धन्यवाद और छिट्टै निको हुनुहोस्।"
+  },
+  "Sinhala": {
+    "upload_instruction": "උපදේශනය අතරතුර වෛද්‍යවරයාට උපකාර වන රසායනාගාර වාර්තා, බෙහෙත් වට්ටෝරු, රූප/වීඩියෝ උඩුගත කිරීමේ බොත්තම භාවිතයෙන් ඔබට උඩුගත කළ හැකිය.",
+    "thank_you": "ස්තූතියියි, ඔබට ඉක්මන් සුවය පතමි."
+  },
+  "Swahili": {
+    "upload_instruction": "Unaweza kupakia ripoti za maabara, maelezo ya daktari, picha/video ukitumia kitufe cha kupakia ambacho kitamsaidia daktari wakati wa mashauriano.",
+    "thank_you": "Asante na upone haraka."
+  },
+  "Arabic": {
+    "upload_instruction": "يمكنك تحميل تقارير المختبر، والوصفات الطبية، والصور/الفيديو باستخدام زر التحميل مما سيساعد الطبيب أثناء الاستشارة.",
+    "thank_you": "شكراً لك وتمنياتنا بالشفاء العاجل."
+  },
+  "French": {
+    "upload_instruction": "Vous pouvez télécharger les rapports de laboratoire, les ordonnances, les images/vidéos à l'aide du bouton de téléchargement ce qui aidera le médecin pendant la consultation.",
+    "thank_you": "Merci et bon rétablissement."
+  },
+  "Spanish": {
+    "upload_instruction": "Puede cargar los informes de laboratorio, recetas, imágenes/videos usando el botón de carga que ayudará al médico durante la consulta.",
+    "thank_you": "Gracias y que se mejore pronto."
+  }
+}

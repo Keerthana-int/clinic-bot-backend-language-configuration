@@ -1,0 +1,45 @@
+.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Virtual environments
+venv/
+.venv/
+python_env/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyc
+
+# Service account & secret keys
+*-key.json
+*-vertexai-key.json
+linqmd-*.json
+credentials.json
+service_account*.json
+
+# Debug / temporary data files
+debug_*.json
+doctors_*.json
+
+# Cache directory
+cache/
+
+# Tests
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# IDE
+.DS_Store
+.vscode/
+.idea/
+
+*.php

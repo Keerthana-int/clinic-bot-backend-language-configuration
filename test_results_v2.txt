@@ -1,0 +1,32 @@
+
+--- TEST: Child + Minor (Cold) (Age: 10, Context: 'cold') ---
+2026-03-20 22:09:13  [INFO] DoctorBot: [Ranking] Doc: Dr. Pedi (Pediatrician) | Final P: 0 | Exp: 10 | Spec: pediatrics | Context: cold
+2026-03-20 22:09:13  [INFO] DoctorBot: [Ranking] Doc: Dr. Neuro (Neurologist) | Final P: 999 | Exp: 15 | Spec: neurology | Context: cold
+2026-03-20 22:09:13  [INFO] DoctorBot: [Ranking] Doc: Dr. Gen (General Physician) | Final P: 999 | Exp: 5 | Spec: general physician | Context: cold
+1. Dr. Pedi (Pediatrician) | P Score: 0 | Exp: 10
+2. Dr. Neuro (Neurologist) | P Score: 999 | Exp: 15
+3. Dr. Gen (General Physician) | P Score: 999 | Exp: 5
+
+--- TEST: Child + Serious (Brain Tumor) (Age: 10, Context: 'brain tumor') ---
+2026-03-20 22:09:13  [INFO] DoctorBot: [Ranking] Doc: Dr. Pedi (Pediatrician) | Final P: 1 | Exp: 10 | Spec: pediatrics | Context: brain tumor
+2026-03-20 22:09:13  [INFO] DoctorBot: [Ranking] Doc: Dr. Neuro (Neurologist) | Final P: 0 | Exp: 15 | Spec: neurology | Context: brain tumor
+2026-03-20 22:09:13  [INFO] DoctorBot: [Ranking] Doc: Dr. Gen (General Physician) | Final P: 999 | Exp: 5 | Spec: general physician | Context: brain tumor
+1. Dr. Neuro (Neurologist) | P Score: 0 | Exp: 15
+2. Dr. Pedi (Pediatrician) | P Score: 1 | Exp: 10
+3. Dr. Gen (General Physician) | P Score: 999 | Exp: 5
+
+--- TEST: Adult + Vision (Age: 30, Context: 'vision') ---
+2026-03-20 22:09:13  [INFO] DoctorBot: [Ranking] Doc: Dr. Pedi (Pediatrician) | Final P: 999 | Exp: 10 | Spec: pediatrics | Context: vision
+2026-03-20 22:09:13  [INFO] DoctorBot: [Ranking] Doc: Dr. Neuro (Neurologist) | Final P: 999 | Exp: 15 | Spec: neurology | Context: vision
+2026-03-20 22:09:13  [INFO] DoctorBot: [Ranking] Doc: Dr. Gen (General Physician) | Final P: 999 | Exp: 5 | Spec: general physician | Context: vision
+1. Dr. Neuro (Neurologist) | P Score: 999 | Exp: 15
+2. Dr. Pedi (Pediatrician) | P Score: 999 | Exp: 10
+3. Dr. Gen (General Physician) | P Score: 999 | Exp: 5
+
+--- TEST: Child + Code (Typo) (Age: 10, Context: 'code') ---
+2026-03-20 22:09:13  [INFO] DoctorBot: [Ranking] Doc: Dr. Pedi (Pediatrician) | Final P: 0 | Exp: 10 | Spec: pediatrics | Context: code
+2026-03-20 22:09:13  [INFO] DoctorBot: [Ranking] Doc: Dr. Neuro (Neurologist) | Final P: 999 | Exp: 15 | Spec: neurology | Context: code
+2026-03-20 22:09:13  [INFO] DoctorBot: [Ranking] Doc: Dr. Gen (General Physician) | Final P: 999 | Exp: 5 | Spec: general physician | Context: code
+1. Dr. Pedi (Pediatrician) | P Score: 0 | Exp: 10
+2. Dr. Neuro (Neurologist) | P Score: 999 | Exp: 15
+3. Dr. Gen (General Physician) | P Score: 999 | Exp: 5

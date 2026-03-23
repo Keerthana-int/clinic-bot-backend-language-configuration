@@ -1,0 +1,6 @@
+
+--- TEST: 10y Child + Cold (Age: 10, Context: 'cold') ---
+2026-03-20 22:32:55  [INFO] DoctorBot: [Ranking] Doc: Dr Balachandra BV (Pediatrician) | Final P: 0 | Exp: 17 | Spec: consultant pediatric | Context: cold
+2026-03-20 22:32:55  [INFO] DoctorBot: [Ranking] Doc: Dr Santosh Kumar PK (Physician) | Final P: 999 | Exp: 24 | Spec: consultant - physici | Context: cold
+1. Dr Balachandra BV (Pediatrician) | P Score: 0 | Exp: 17
+2. Dr Santosh Kumar PK (Physician) | P Score: 999 | Exp: 24

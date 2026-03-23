@@ -1,0 +1,18 @@
+
+--- TEST: Child + Eye (Minor) (Age: 10, Context: 'eye') ---
+2026-03-20 22:27:55  [INFO] DoctorBot: [Ranking] Doc: Dr Balachandra BV (Pediatrician) | Final P: 0 | Exp: 17 | Spec: consultant pediatric | Context: eye
+2026-03-20 22:27:55  [INFO] DoctorBot: [Ranking] Doc: Dr. Usha Shree (Ophthalmologist) | Final P: 0 | Exp: 12 | Spec: visionary expert in  | Context: eye
+1. Dr Balachandra BV (Pediatrician) | P Score: 0 | Exp: 17
+2. Dr. Usha Shree (Ophthalmologist) | P Score: 0 | Exp: 12
+
+--- TEST: Adult + Visionary (Age: 30, Context: 'eye visionary') ---
+2026-03-20 22:27:55  [INFO] DoctorBot: [Ranking] Doc: Dr Balachandra BV (Pediatrician) | Final P: 1 | Exp: 17 | Spec: consultant pediatric | Context: eye visionary
+2026-03-20 22:27:55  [INFO] DoctorBot: [Ranking] Doc: Dr. Usha Shree (Ophthalmologist) | Final P: 0 | Exp: 12 | Spec: visionary expert in  | Context: eye visionary
+1. Dr. Usha Shree (Ophthalmologist) | P Score: 0 | Exp: 12
+2. Dr Balachandra BV (Pediatrician) | P Score: 1 | Exp: 17
+
+--- TEST: Adult + Allergy (Age: 30, Context: 'allergy') ---
+2026-03-20 22:27:55  [INFO] DoctorBot: [Ranking] Doc: Dr Balachandra BV (Pediatrician) | Final P: 0 | Exp: 17 | Spec: consultant pediatric | Context: allergy
+2026-03-20 22:27:55  [INFO] DoctorBot: [Ranking] Doc: Dr. Usha Shree (Ophthalmologist) | Final P: 1 | Exp: 12 | Spec: visionary expert in  | Context: allergy
+1. Dr Balachandra BV (Pediatrician) | P Score: 0 | Exp: 17
+2. Dr. Usha Shree (Ophthalmologist) | P Score: 1 | Exp: 12
